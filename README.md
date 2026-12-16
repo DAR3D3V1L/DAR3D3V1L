@@ -1,172 +1,64 @@
-<div align="center">
+<a href="https://dar3d3v1l.github.io/"><img src="./assets/devansh.svg" width="100%" alt="Devansh Prajapati · DAR3D3V1L · AI tools and backend development"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19,24,30&height=200&section=header&text=Devansh%20Prajapati&fontSize=42&fontAlignY=35&desc=AI%20Engineer%20%7C%20ML%20Enthusiast%20%7C%20Problem%20Solver&descSize=18&descAlignY=55&animation=twinkling" width="100%"/>
+<p align="center">
+  <a href="https://dar3d3v1l.github.io/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://dar3d3v1l.github.io/#blog"><strong>Blog</strong></a> &nbsp; · &nbsp;
+  <a href="https://medium.com/@d4r3d3v1l"><strong>Medium</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/devansharya/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:devansh_arya@outlook.com"><strong>Email</strong></a>
+</p>
 
-</div>
+I’m a computer science student at **Galgotias University**, graduating in **2027**. I got tired of pasting my solutions into ChatGPT to ask why they were slow, so I built [AlgoInspect](https://github.com/DAR3D3V1L/AlgoInspect). Now I’m exploring how AI agents can tell useful information from instructions hidden in tool results.
 
----
+**Open to software engineering internships** in AI and backend development.
 
-## 👋 Hey, I'm Devansh
+## Selected projects
 
-B.Tech CSE (AI & ML) student passionate about full-stack development, backend engineering, and AI-powered tools. I enjoy building practical projects using Java, Spring Boot, React, Python, and LLM APIs while continuously learning through hands-on development and problem-solving.
-
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### 💬 Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-
-### 🧠 AI / ML
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-11557C?style=for-the-badge&logo=plotly&logoColor=white_)
-
-### 🌐 Frameworks & Web
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### ⚙️ Tools & Platforms
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-</div>
-
----
-
-## 🚀 Projects I've Built
-
-<table align="center">
-  <tr>
-    <!-- Workloom -->
-    <td align="center" width="50%">
-      <h3>🧵 Workloom</h3>
-      <p><strong>Collaborative Task Management Platform</strong></p>
-      <p>
-        I built this because most task tools are either too simple or too
-        bloated for small teams. Admins can create projects, assign prioritized
-        tasks, and monitor overdue work through a live dashboard  members only
-        see what's assigned to them. Deployed and running on Railway.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white"/>
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-      </p>
-      <a href="https://github.com/DAR3D3V1L/Workloom">
-        <img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white"/>
-      </a>
-    </td>
-    <!-- HireSphere -->
-    <td align="center" width="50%">
-      <h3>💼 HireSphere</h3>
-      <p><strong>Full-Stack Java Web Application</strong></p>
-      <p>
-        Built a complete hiring platform from the ground up : login, role-based
-        access for recruiters and applicants, resume uploads, and job filtering.
-        Covers the whole workflow so both sides of the hiring process aren't
-        jumping between five different tools.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-        <img src="https://img.shields.io/badge/JSP/Servlets-007396?style=flat-square&logo=java&logoColor=white"/>
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-      </p>
-      <a href="https://github.com/DAR3D3V1L/HireSphere">
-        <img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white"/>
-      </a>
-    </td>
-  </tr>
-
-  <tr>
-    <!-- Expense Tracker -->
-    <td align="center" width="50%">
-      <h3>💰 Expense Tracker</h3>
-      <p><strong>Flask Web Application</strong></p>
-      <p>
-        A no-nonsense web app for logging and tracking daily expenses. I wanted
-        something lightweight that I'd actually use  clean UI, nothing bloated,
-        and easy to self-host.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
-        <img src="https://img.shields.io/badge/HTML/CSS-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-      </p>
-      <a href="https://github.com/DAR3D3V1L/Expense-Tracker">
-        <img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white"/>
-      </a>
-    </td>
-    <!-- AlgoInspect -->
-    <td align="center" width="50%">
-      <h3>⚡ AlgoInspect</h3>
-      <p><strong>AI Code Analysis Tool</strong></p>
-      <p>
-        LeetCode tells you if your solution passes  it doesn't tell you
-        <em>why</em> it's slow or how to think better. I built this React + Vite
-        tool using <strong>LLM APIs</strong> to actually review your code:
-        complexity breakdowns, algorithm insights, optimization suggestions, and
-        progress tracking over time.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Groq-FF6B6B?style=flat-square&logo=openai&logoColor=white"/>
-      </p>
-      <a href="https://github.com/DAR3D3V1L/AlgoInspect">
-        <img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white"/>
-      </a>
-    </td>
-  </tr>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/DAR3D3V1L/TIGuard"><img width="100%" src="./assets/shield.svg" alt="TIGuard repository"></a>
+<h3><a href="https://github.com/DAR3D3V1L/TIGuard">TIGuard ↗</a></h3>
+<p>Flags possible prompt injections in AI tool results and lets you review the classifier’s decisions. I tested it on 120 unseen examples to find what it missed.</p>
+<code>Python</code> <code>FastAPI</code> <code>MiniLM</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/DAR3D3V1L/AlgoInspect"><img width="100%" src="./assets/code.svg" alt="AlgoInspect repository"></a>
+<h3><a href="https://github.com/DAR3D3V1L/AlgoInspect">AlgoInspect ↗</a></h3>
+<p>Explains why a solution takes time or memory, suggests a faster approach and keeps a history so you can compare attempts.</p>
+<code>React</code> <code>Vite</code> <code>Groq API</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/DAR3D3V1L/Workloom"><img width="100%" src="./assets/board.svg" alt="Workloom repository"></a>
+<h3><a href="https://github.com/DAR3D3V1L/Workloom">Workloom ↗</a></h3>
+<p>Gives team leads a view of overdue tasks and workload. Each member gets a focused list of their own assignments.</p>
+<code>Next.js</code> <code>Prisma</code> <code>PostgreSQL</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/DAR3D3V1L/HireSphere"><img width="100%" src="./assets/briefcase.svg" alt="HireSphere repository"></a>
+<h3><a href="https://github.com/DAR3D3V1L/HireSphere">HireSphere ↗</a></h3>
+<p>Connects both sides of a job search. Candidates save openings and apply, while recruiters post roles and review applications.</p>
+<code>Java</code> <code>Spring Boot</code> <code>MySQL</code>
+</td>
+</tr>
 </table>
 
+I also built [LazyUpdate](https://github.com/DAR3D3V1L/LazyUpdate) to automate Ubuntu package maintenance and [Expense Tracker](https://github.com/DAR3D3V1L/Expense-Tracker) to log daily spending with Flask.
+
+## Writing
+
+- [I Built TIGuard to Catch Prompt Injections in AI Tool Results](https://medium.com/@d4r3d3v1l/i-built-tiguard-to-catch-prompt-injections-in-ai-tool-results-b754d77e0756)
+- [I Was Tired of Copy-Pasting Code into ChatGPT. So I Built My Own AI Tool.](https://medium.com/@d4r3d3v1l/i-was-tired-of-copy-pasting-code-into-chatgpt-so-i-built-my-own-ai-tool-d8eaf66e0398)
+
+## What I work with
+
+**Languages** &nbsp; Python, Java, TypeScript, JavaScript, SQL, Bash  
+**AI and data** &nbsp; scikit-learn, NumPy, OpenCV, sentence embeddings  
+**Web and APIs** &nbsp; FastAPI, Flask, Spring Boot, React, Next.js  
+**Storage and tooling** &nbsp; PostgreSQL, MySQL, Docker, Linux, Git
+
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=DAR3D3V1L&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=6C63FF&text_color=C9D1D9" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=DAR3D3V1L&theme=tokyonight&hide_border=true&background=0D1117&ring=6C63FF&fire=6C63FF&currStreakLabel=6C63FF" />
-
-<br/>
-
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DAR3D3V1L&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&text_color=C9D1D9" />
-
-</div>
-
----
-
-<div align="center">
-
-### 🤝 Want to Build Something Together?
-
-I'm always up for interesting **AI/ML projects**  whether it's a wild idea you want to prototype, an open-source project that needs a hand, or just a good conversation about tech. Feel free to reach out.
-
-[![LinkedIn](https://img.shields.io/badge/-Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/devansharya)
-[![Email](https://img.shields.io/badge/-Drop_a_Mail-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:devansh_arya@outlook.com)
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=DAR3D3V1L&color=6C63FF&style=for-the-badge&label=PROFILE+VIEWS)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19,24,30&height=100&section=footer" width="100%"/>
-
-</div>
+**Working on an AI or backend project?** [Tell me about it on LinkedIn](https://www.linkedin.com/in/devansharya/) or [send me an email](mailto:devansh_arya@outlook.com).
