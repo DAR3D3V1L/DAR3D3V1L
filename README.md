@@ -8,9 +8,13 @@
   <a href="mailto:devansh_arya@outlook.com"><strong>Email</strong></a>
 </p>
 
-I’m a computer science student at **Galgotias University**, graduating in **2027**. I got tired of pasting my solutions into ChatGPT to ask why they were slow, so I built [AlgoInspect](https://github.com/DAR3D3V1L/AlgoInspect). Now I’m exploring how AI agents can tell useful information from instructions hidden in tool results.
+Most software fails at the boundary between what a system receives and what it should trust. I’m **Devansh Prajapati**, a computer science student at **Galgotias University** graduating in **2027**, building AI-powered tools that make those boundaries easier to understand.
 
-**Open to software engineering internships** in AI and backend development.
+I built [AlgoInspect](https://github.com/DAR3D3V1L/AlgoInspect) because “your code passed” never answers the interesting question: **why was it slow?** I built [TIGuard](https://github.com/DAR3D3V1L/TIGuard) to investigate a harder one: **can an AI agent distinguish useful tool output from instructions hiding inside it?**
+
+I like difficult bugs, sharp interfaces and systems that explain themselves.
+
+**Open to software engineering internships** in AI, backend development and developer tooling.
 
 ## Selected projects
 
@@ -61,4 +65,8 @@ I also built [LazyUpdate](https://github.com/DAR3D3V1L/LazyUpdate) to automate U
 
 ---
 
-**Working on an AI or backend project?** [Tell me about it on LinkedIn](https://www.linkedin.com/in/devansharya/) or [send me an email](mailto:devansh_arya@outlook.com).
+## Final build
+
+I’m looking for the next hard problem worth turning into a working system. If you’re building something in AI, backend engineering or developer tooling, [find me on LinkedIn](https://www.linkedin.com/in/devansharya/) or [send me an email](mailto:devansh_arya@outlook.com).
+
+> **Ship the experiment. Measure the failure. Fix the boundary.**
