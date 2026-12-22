@@ -3,7 +3,8 @@
 <rect width="1200" height="380" rx="28" fill="#fff6e6"/>
 <g fill="#201e24">
 <rect x="65" y="60" width="223" height="48" rx="24"/>
-<text x="89" y="92" font-family="monospace" font-weight="bold" font-size="23" fill="#fff6e6"><tspan fill="#ff876a">&gt;_ </tspan>DAR3D3V1L</text>
+<clipPath id="typing"><rect x="82" y="61" width="0" height="46"><animate attributeName="width" values="0;205;205;0" keyTimes="0;.22;.72;1" dur="5s" repeatCount="indefinite"/></rect></clipPath>
+<text x="89" y="92" clip-path="url(#typing)" font-family="monospace" font-weight="bold" font-size="23" fill="#fff6e6"><tspan fill="#ff876a">&gt;_ </tspan>DAR3D3V1L<tspan fill="#ff876a">_</tspan></text>
 <text x="61" y="211" font-family="Arial,Helvetica,sans-serif" font-size="81" letter-spacing="-4" font-weight="bold">Devansh Prajapati<tspan fill="#ff694b">.</tspan></text>
 <path d="M414 242Q531 221 705 234Q572 232 504 244" stroke="#ff694b" stroke-width="7" stroke-linecap="round" fill="none"/>
 <text x="68" y="303" font-family="Arial,Helvetica,sans-serif" font-size="32" letter-spacing="-.6">AI tools <tspan fill="#ed6244"> / </tspan> Backend development</text>
