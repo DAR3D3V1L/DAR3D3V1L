@@ -14,6 +14,41 @@ I’m a computer science student at **Galgotias University**, graduating in **20
 
 **Open to software engineering internships** in AI, backend development and developer tooling.
 
+## Selected projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/DAR3D3V1L/TIGuard"><img width="100%" src="./assets/shield.svg" alt="TIGuard repository"></a>
+<h3><a href="https://github.com/DAR3D3V1L/TIGuard">TIGuard ↗</a></h3>
+<p>Flags possible prompt injections in AI tool results and lets you review the classifier’s decisions.</p>
+<code>Python</code> <code>FastAPI</code> <code>MiniLM</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/DAR3D3V1L/AlgoInspect"><img width="100%" src="./assets/code.svg" alt="AlgoInspect repository"></a>
+<h3><a href="https://github.com/DAR3D3V1L/AlgoInspect">AlgoInspect ↗</a></h3>
+<p>Explains why a solution takes time or memory, suggests a faster approach and keeps a history for comparison.</p>
+<code>React</code> <code>Vite</code> <code>Groq API</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/DAR3D3V1L/Workloom"><img width="100%" src="./assets/board.svg" alt="Workloom repository"></a>
+<h3><a href="https://github.com/DAR3D3V1L/Workloom">Workloom ↗</a></h3>
+<p>Gives team leads a view of overdue tasks and workload. Each member gets a focused list of their assignments.</p>
+<code>Next.js</code> <code>Prisma</code> <code>PostgreSQL</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/DAR3D3V1L/HireSphere"><img width="100%" src="./assets/briefcase.svg" alt="HireSphere repository"></a>
+<h3><a href="https://github.com/DAR3D3V1L/HireSphere">HireSphere ↗</a></h3>
+<p>Connects candidates and recruiters through job search, applications and recruiter review.</p>
+<code>Java</code> <code>Spring Boot</code> <code>MySQL</code>
+</td>
+</tr>
+</table>
+
+I also built [LazyUpdate](https://github.com/DAR3D3V1L/LazyUpdate) to automate Ubuntu package maintenance and [Expense Tracker](https://github.com/DAR3D3V1L/Expense-Tracker) to log daily spending with Flask.
+
 ## Writing
 
 - [I Built TIGuard to Catch Prompt Injections in AI Tool Results](https://medium.com/@d4r3d3v1l/i-built-tiguard-to-catch-prompt-injections-in-ai-tool-results-b754d77e0756)
