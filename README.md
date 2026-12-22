@@ -1,11 +1,11 @@
 <a href="https://dar3d3v1l.github.io/"><img src="./assets/devansh.svg" width="100%" alt="Devansh Prajapati · DAR3D3V1L · AI tools and backend development"></a>
 
 <p align="center">
-  <a href="https://dar3d3v1l.github.io/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
-  <a href="https://dar3d3v1l.github.io/#blog"><strong>Blog</strong></a> &nbsp; · &nbsp;
-  <a href="https://medium.com/@d4r3d3v1l"><strong>Medium</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/devansharya/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
-  <a href="mailto:devansh_arya@outlook.com"><strong>Email</strong></a>
+  <a href="https://dar3d3v1l.github.io/"><img src="https://img.shields.io/badge/Portfolio-ff694b?style=for-the-badge&logo=googlechrome&logoColor=201e24" alt="Portfolio"></a>
+  <a href="https://dar3d3v1l.github.io/#blog"><img src="https://img.shields.io/badge/Blog-f6c85f?style=for-the-badge&logo=hashnode&logoColor=201e24" alt="Blog"></a>
+  <a href="https://medium.com/@d4r3d3v1l"><img src="https://img.shields.io/badge/Medium-ffffff?style=for-the-badge&logo=medium&logoColor=201e24" alt="Medium"></a>
+  <a href="https://www.linkedin.com/in/devansharya/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=ffffff" alt="LinkedIn"></a>
+  <a href="mailto:devansh_arya@outlook.com"><img src="https://img.shields.io/badge/Email-8b5cf6?style=for-the-badge&logo=microsoftoutlook&logoColor=ffffff" alt="Email"></a>
 </p>
 
 ## About me
