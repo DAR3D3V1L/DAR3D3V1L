@@ -1,11 +1,11 @@
 <a href="https://dar3d3v1l.github.io/"><img src="./assets/devansh.svg" width="100%" alt="Devansh Prajapati · DAR3D3V1L · AI tools and backend development"></a>
 
 <p align="center">
-  <a href="https://dar3d3v1l.github.io/"><img src="https://cdn.simpleicons.org/googlechrome/ff694b" width="30" height="30" alt="Portfolio" title="Portfolio"></a>&nbsp;&nbsp;
-  <a href="https://dar3d3v1l.github.io/#blog"><img src="https://cdn.simpleicons.org/rss/f6c85f" width="30" height="30" alt="Blog" title="Blog"></a>&nbsp;&nbsp;
-  <a href="https://medium.com/@d4r3d3v1l"><img src="https://cdn.simpleicons.org/medium/ffffff" width="30" height="30" alt="Medium" title="Medium"></a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/devansharya/"><img src="https://cdn.simpleicons.org/linkedin/0a66c2" width="30" height="30" alt="LinkedIn" title="LinkedIn"></a>&nbsp;&nbsp;
-  <a href="mailto:devansh_arya@outlook.com"><img src="https://cdn.simpleicons.org/microsoftoutlook/8b5cf6" width="30" height="30" alt="Email" title="Email"></a>
+  <a href="https://dar3d3v1l.github.io/"><img src="./assets/icon-portfolio.svg" width="30" height="30" alt="Portfolio" title="Portfolio"></a>&nbsp;&nbsp;
+  <a href="https://dar3d3v1l.github.io/#blog"><img src="./assets/icon-blog.svg" width="30" height="30" alt="Blog" title="Blog"></a>&nbsp;&nbsp;
+  <a href="https://medium.com/@d4r3d3v1l"><img src="./assets/icon-medium.svg" width="30" height="30" alt="Medium" title="Medium"></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/devansharya/"><img src="./assets/icon-linkedin.svg" width="30" height="30" alt="LinkedIn" title="LinkedIn"></a>&nbsp;&nbsp;
+  <a href="mailto:devansh_arya@outlook.com"><img src="./assets/icon-email.svg" width="30" height="30" alt="Email" title="Email"></a>
 </p>
 
 ## About me
