@@ -8,6 +8,12 @@
   <a href="mailto:devansh_arya@outlook.com"><strong>Email</strong></a>
 </p>
 
+## About me
+
+I’m a computer science student at **Galgotias University**, graduating in **2027**. I build practical AI and backend systems, write about what I learn, and enjoy turning difficult technical problems into simple, working tools.
+
+**Open to software engineering internships** in AI, backend development and developer tooling.
+
 ## Writing
 
 - [I Built TIGuard to Catch Prompt Injections in AI Tool Results](https://medium.com/@d4r3d3v1l/i-built-tiguard-to-catch-prompt-injections-in-ai-tool-results-b754d77e0756)
