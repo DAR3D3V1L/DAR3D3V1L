@@ -1,70 +1,53 @@
-<a href="https://dar3d3v1l.github.io/"><img src="./assets/devansh.svg" width="100%" alt="Devansh Prajapati · DAR3D3V1L · AI tools and backend development"></a>
+<a href="https://dar3d3v1l.github.io/"><img src="./assets/devansh.svg" width="100%" alt="Hi, I’m Devansh Prajapati. Open to internships. Visit my portfolio."></a>
 
 <p align="center">
-  <a href="https://dar3d3v1l.github.io/"><img src="./assets/icon-portfolio.svg" width="30" height="30" alt="Portfolio" title="Portfolio"></a>&nbsp;&nbsp;
-  <a href="https://dar3d3v1l.github.io/#blog"><img src="./assets/icon-blog.svg" width="30" height="30" alt="Blog" title="Blog"></a>&nbsp;&nbsp;
-  <a href="https://medium.com/@d4r3d3v1l"><img src="./assets/icon-medium.svg" width="30" height="30" alt="Medium" title="Medium"></a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/devansharya/"><img src="./assets/icon-linkedin.svg" width="30" height="30" alt="LinkedIn" title="LinkedIn"></a>&nbsp;&nbsp;
-  <a href="mailto:devansh_arya@outlook.com"><img src="./assets/icon-email.svg" width="30" height="30" alt="Email" title="Email"></a>
+  <a href="https://dar3d3v1l.github.io/"><img src="./assets/icon-portfolio.svg" width="24" height="24" alt="Portfolio" title="Portfolio"></a>&nbsp;&nbsp;
+  <a href="https://dar3d3v1l.github.io/#blog"><img src="./assets/icon-blog.svg" width="24" height="24" alt="Blog" title="Blog"></a>&nbsp;&nbsp;
+  <a href="https://medium.com/@d4r3d3v1l"><img src="./assets/icon-medium.svg" width="24" height="24" alt="Medium" title="Medium"></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/devansharya/"><img src="./assets/icon-linkedin.svg" width="24" height="24" alt="LinkedIn" title="LinkedIn"></a>&nbsp;&nbsp;
+  <a href="mailto:devansh_arya@outlook.com"><img src="./assets/icon-email.svg" width="24" height="24" alt="Email" title="Email"></a>
 </p>
 
-## About me
-
-I’m a computer science student at **Galgotias University**, graduating in **2027**. I build practical AI and backend systems, write about what I learn, and enjoy turning difficult technical problems into simple, working tools.
-
-**Open to software engineering internships** in AI, backend development and developer tooling.
+I’m **Devansh Prajapati**, a computer science student at **Galgotias University** (class of 2027). I build tools that help developers understand slow code and spot suspicious instructions in AI workflows.
 
 ## Selected projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/DAR3D3V1L/TIGuard"><img width="100%" src="./assets/shield.svg" alt="TIGuard repository"></a>
-<h3><a href="https://github.com/DAR3D3V1L/TIGuard">TIGuard ↗</a></h3>
-<p>Flags possible prompt injections in AI tool results and lets you review the classifier’s decisions.</p>
-<code>Python</code> <code>FastAPI</code> <code>MiniLM</code>
+<a href="https://github.com/DAR3D3V1L/TIGuard"><img width="100%" src="./assets/shield.svg" alt=""><br><strong>TIGuard</strong></a>
+<br>Flags hidden instructions in AI tool results for review.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/DAR3D3V1L/AlgoInspect"><img width="100%" src="./assets/code.svg" alt="AlgoInspect repository"></a>
-<h3><a href="https://github.com/DAR3D3V1L/AlgoInspect">AlgoInspect ↗</a></h3>
-<p>Explains why a solution takes time or memory, suggests a faster approach and keeps a history for comparison.</p>
-<code>React</code> <code>Vite</code> <code>Groq API</code>
+<a href="https://github.com/DAR3D3V1L/AlgoInspect"><img width="100%" src="./assets/code.svg" alt=""><br><strong>AlgoInspect</strong></a>
+<br>Explains where an algorithm spends time and memory.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/DAR3D3V1L/Workloom"><img width="100%" src="./assets/board.svg" alt="Workloom repository"></a>
-<h3><a href="https://github.com/DAR3D3V1L/Workloom">Workloom ↗</a></h3>
-<p>Gives team leads a view of overdue tasks and workload. Each member gets a focused list of their assignments.</p>
-<code>Next.js</code> <code>Prisma</code> <code>PostgreSQL</code>
+<a href="https://github.com/DAR3D3V1L/HireSphere"><img width="100%" src="./assets/briefcase.svg" alt=""><br><strong>HireSphere</strong></a>
+<br>Tracks applications from search to review.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/DAR3D3V1L/HireSphere"><img width="100%" src="./assets/briefcase.svg" alt="HireSphere repository"></a>
-<h3><a href="https://github.com/DAR3D3V1L/HireSphere">HireSphere ↗</a></h3>
-<p>Connects candidates and recruiters through job search, applications and recruiter review.</p>
-<code>Java</code> <code>Spring Boot</code> <code>MySQL</code>
+<a href="https://github.com/DAR3D3V1L/Workloom"><img width="100%" src="./assets/board.svg" alt=""><br><strong>Workloom</strong></a>
+<br>Shows who owns each task and what’s overdue.
 </td>
 </tr>
 </table>
 
-I also built [LazyUpdate](https://github.com/DAR3D3V1L/LazyUpdate) to automate Ubuntu package maintenance and [Expense Tracker](https://github.com/DAR3D3V1L/Expense-Tracker) to log daily spending with Flask.
+[LazyUpdate](https://github.com/DAR3D3V1L/LazyUpdate) automates Ubuntu updates. [Expense Tracker](https://github.com/DAR3D3V1L/Expense-Tracker) logs daily spending with Flask.
+
+## Open source
+
+- **OWASP DockSec** · [Fixed a crash when a security waiver used a YAML timestamp](https://github.com/OWASP/DockSec/pull/349)
+- **SafeAI** · [Versioned JSON scan reports](https://github.com/IkarusAILabs/SafeAI/pull/403) and [added automated checks for missing rule documentation](https://github.com/IkarusAILabs/SafeAI/pull/405)
+- **ZAP** · [Clarified the PCAP and PCAPNG import menu](https://github.com/zaproxy/zap-extensions/pull/8013)
 
 ## Writing
 
-- [I Built TIGuard to Catch Prompt Injections in AI Tool Results](https://medium.com/@d4r3d3v1l/i-built-tiguard-to-catch-prompt-injections-in-ai-tool-results-b754d77e0756)
-- [I Was Tired of Copy-Pasting Code into ChatGPT. So I Built My Own AI Tool.](https://medium.com/@d4r3d3v1l/i-was-tired-of-copy-pasting-code-into-chatgpt-so-i-built-my-own-ai-tool-d8eaf66e0398)
-
-## What I work with
-
-**Languages** &nbsp; Python, Java, TypeScript, JavaScript, SQL, Bash  
-**AI and data** &nbsp; scikit-learn, NumPy, OpenCV, sentence embeddings  
-**Web and APIs** &nbsp; FastAPI, Flask, Spring Boot, React, Next.js  
-**Storage and tooling** &nbsp; PostgreSQL, MySQL, Docker, Linux, Git
+- [Catching prompt injections in AI tool results with TIGuard](https://medium.com/@d4r3d3v1l/i-built-tiguard-to-catch-prompt-injections-in-ai-tool-results-b754d77e0756)
+- [Why I built AlgoInspect instead of pasting code into ChatGPT](https://medium.com/@d4r3d3v1l/i-was-tired-of-copy-pasting-code-into-chatgpt-so-i-built-my-own-ai-tool-d8eaf66e0398)
 
 ---
 
-## Final build
-
-I’m looking for the next hard problem worth turning into a working system. If you’re building something in AI, backend engineering or developer tooling, [find me on LinkedIn](https://www.linkedin.com/in/devansharya/) or [send me an email](mailto:devansh_arya@outlook.com).
-
-> **Ship the experiment. Measure the failure. Fix the boundary.**
+I work mostly with **Python, Java and TypeScript**. I’m looking for an internship in AI, backend engineering or developer tools. [Get in touch](mailto:devansh_arya@outlook.com)
