@@ -2,7 +2,6 @@
 
 <p align="center">
   <a href="https://dar3d3v1l.github.io/"><img src="./assets/icon-portfolio.svg" width="24" height="24" alt="Portfolio" title="Portfolio"></a>&nbsp;&nbsp;
-  <a href="https://dar3d3v1l.github.io/#blog"><img src="./assets/icon-blog.svg" width="24" height="24" alt="Blog" title="Blog"></a>&nbsp;&nbsp;
   <a href="https://medium.com/@d4r3d3v1l"><img src="./assets/icon-medium.svg" width="24" height="24" alt="Medium" title="Medium"></a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/devansharya/"><img src="./assets/icon-linkedin.svg" width="24" height="24" alt="LinkedIn" title="LinkedIn"></a>&nbsp;&nbsp;
   <a href="mailto:devansh_arya@outlook.com"><img src="./assets/icon-email.svg" width="24" height="24" alt="Email" title="Email"></a>
