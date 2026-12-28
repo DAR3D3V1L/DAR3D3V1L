@@ -10,6 +10,10 @@
 
 I’m **Devansh Prajapati**, a computer science student at **Galgotias University** (class of 2027). I build tools that help developers understand slow code and spot suspicious instructions in AI workflows.
 
+## Skills
+
+<img src="./assets/skills.svg" width="100%" alt="Python, Java, TypeScript, SQL, Git, React, FastAPI, Next.js and scikit-learn">
+
 ## Selected projects
 
 <table>
