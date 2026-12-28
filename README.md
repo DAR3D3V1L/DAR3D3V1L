@@ -48,6 +48,7 @@ I’m **Devansh Prajapati**, a computer science student at **Galgotias Universit
 
 ## Writing
 
+- [I Finally Contributed to Open Source (And Nobody Yelled at Me)](https://medium.com/@d4r3d3v1l/i-finally-contributed-to-open-source-and-nobody-yelled-at-me-2702c9672b45)
 - [Catching prompt injections in AI tool results with TIGuard](https://medium.com/@d4r3d3v1l/i-built-tiguard-to-catch-prompt-injections-in-ai-tool-results-b754d77e0756)
 - [Why I built AlgoInspect instead of pasting code into ChatGPT](https://medium.com/@d4r3d3v1l/i-was-tired-of-copy-pasting-code-into-chatgpt-so-i-built-my-own-ai-tool-d8eaf66e0398)
 
