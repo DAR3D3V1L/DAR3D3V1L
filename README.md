@@ -34,7 +34,7 @@ I’m **Devansh Prajapati**, a computer science student at **Galgotias Universit
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/DAR3D3V1L/FlowForge"><img width="100%" src="./assets/board.svg" alt=""><br><strong>FlowForge</strong></a>
-<br>A project tracker for teams that plan in sprints and work from a board.
+<br>Helps teams plan sprints and track issues on a shared board.
 </td>
 </tr>
 </table>
